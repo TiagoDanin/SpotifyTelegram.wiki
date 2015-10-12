@@ -1,5 +1,6 @@
-* Scrobble (+Last.fm)
+* Scrobble (+Last.fm) ✔️
 * Search by id
+* Search music ❤✔️
 * Searching for artists
 * Searching for playlist
 * User’s Profile
